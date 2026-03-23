@@ -1,0 +1,6 @@
+body { font-family: Inter, system-ui, sans-serif; }
+.sidebar { width: 260px; min-height: 100vh; }
+.nav-link { border-radius: .5rem; }
+.nav-link:hover { background: rgba(255,255,255,.1); }
+pre { white-space: pre-wrap; }
+@media (max-width: 991px) { .sidebar { width: 100%; min-height: auto; } .d-flex { flex-direction: column; } }
